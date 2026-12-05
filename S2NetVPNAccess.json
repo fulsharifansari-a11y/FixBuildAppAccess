@@ -1,0 +1,11 @@
+{
+    "Message": "This app blocked by developer! Contact: Fixbuild!",
+    "app.fixbuild.vpncore.s2netvpn": {
+        "isDestroy": false,
+        "isCheck": true,
+        "cBlockApi": "vktr11ixHgiHNDQi2+aqJVPDSdtDvb1YOZ9KAXtYNdYAfRq2Kt9ZvA==",
+        "cBlockGet": "sws4zwUavNLs5iKCj0GZ/FGwQ6jo05WdnFX2A+qD6QvP/oWsV0agpo1pac6J9dnztPTvcX+1ScY=",
+        "cBlockPost": "rdcdbzMgG7UyYIgfjiN57xuTgvROD5697dJ7gSJJEkKRr7FY",
+        "cBlockNotice": "VnWdBCqz38ouHOhz/AF0Zd7ozLgVU4VHSbDVSbWTFw3bfhW+JnJ3LTGzY4kpppJD25+EVJccuyYdGTpOXqaANJtJLxacOVgnhAYNFjoFNGqdOoSuPy88mNmorc+FQVmJrGSj9LrM682536YB"
+    }
+}
